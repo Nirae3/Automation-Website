@@ -21,3 +21,7 @@ Our website represents a business that creates custom automation systems for eve
 From organizing receipts and managing expenses to automating basic marketing workflows, our services make life simpler and more efficient. Users don’t need to learn new apps or complicated software — we design solutions that fit seamlessly into their routines.
 
 The website serves as a gateway to these automation solutions, showing visitors how automation can simplify their day-to-day life, providing clear examples, and inviting them to start automating tasks they no longer want to do manually.
+
+
+# PUSH 2 LOOK  
+<img width="576" height="1249" alt="image" src="https://github.com/user-attachments/assets/650746a4-9ba2-407d-a532-073b62c225f1" />
