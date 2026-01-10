@@ -9,6 +9,8 @@ function App() {
       <Routes>
         {/* This makes Home the default page */}
         <Route path="/" element={<Home />} />
+        {/* This creates the link for the HOme page */}
+        <Route path="/Home" element={<Home />} />
         {/* This creates the link for the second page */}
         <Route path="/ReceiptAutomation" element={<ReceiptAutomation />} />
       </Routes>
